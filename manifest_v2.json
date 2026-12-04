@@ -1,0 +1,30 @@
+{
+  "item": {
+    "id": "979876872712",
+    "restype": "watchface",
+    "name": "和平精英",
+    "description": "和平精英图标",
+    "preview": [
+      "media/1000006262.webp",
+      "media/1000006261.webp",
+      "media/1000006260.webp"
+    ],
+    "icon": "media/1000006262.webp",
+    "cover": "media/1000006264.webp",
+    "author": [
+      {
+        "name": "hftuhfhu",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "3.1.33",
+      "file_name": "downloads/Recordings_1.zip",
+      "versionCode": 154568
+    }
+  },
+  "ext": {}
+}
